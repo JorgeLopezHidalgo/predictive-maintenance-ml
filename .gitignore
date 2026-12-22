@@ -1,0 +1,13 @@
+# Virtual environments
+.venv/
+.venv*/
+venv/
+
+# Data (download with: python -m src.download_data)
+data/
+
+# Python and tooling caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
